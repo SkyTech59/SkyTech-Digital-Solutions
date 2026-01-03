@@ -9,6 +9,7 @@ header {
     background-color: #0b2a4a;
     color: white;
     padding: 20px;
+    border-radius: 5px;
 }
 /* Branding Area */
 .branding img {
@@ -57,11 +58,13 @@ nav a:hover {
     margin-top: 15px;
     padding: 10px;
     border: 1px solid #0b2a4a;
+    border-radius: 15px;
     color: #0b2a4a;
     text-decoration: none;
 }
 .cta-link:hover{
-    background-color: blue;
+    background-color: #1d4f7a;
+    background-color: ;
     color: white;
 }
 /* Content Sections */
@@ -85,6 +88,7 @@ img {
     width: 45%;
     margin: 10px;
     border: 1px solid #ccc;
+    border-radius: 10px;
 }
 .work-space img {
    display: inline-block;
@@ -104,4 +108,5 @@ footer {
     color: white;
     text-align: center;
     padding: 15px;
+    border-radius: 5px;
 }
