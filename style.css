@@ -1,0 +1,107 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+/* Header */
+header {
+    background-color: #0b2a4a;
+    color: white;
+    padding: 20px;
+}
+/* Branding Area */
+.branding img {
+    width: 100px;
+    vertical-align: middle;
+    border-radius: 20px;
+}
+.branding h1 {
+    display: inline-block;
+    margin-left: 15px;
+    vertical-align: middle;
+    font-size: 60px;
+    font-weight: bold;
+}
+.brand-name{
+    color: blue;
+}
+span{
+    color: darkorange;
+}
+/* Navigation */
+nav{
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    padding: 5px 10px;
+    display: inline-block;
+    
+}
+nav a:hover {
+    background-color: #1d4f7a;
+}
+/* Hero Section */
+.hero-section {
+    margin: 20px;
+    padding: 30px;
+    border: 1px solid #ccc;
+    background-color: #f4f7fb;
+}
+/* CTA Link */
+.cta-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #0b2a4a;
+    color: #0b2a4a;
+    text-decoration: none;
+}
+.cta-link:hover{
+    background-color: blue;
+    color: white;
+}
+/* Content Sections */
+.content-section {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+/* Service Boxes */
+.service-box {
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #aaa;
+}
+/* Price */
+.price {
+    font-weight: bold;
+}
+/* Images */
+img {
+    width: 45%;
+    margin: 10px;
+    border: 1px solid #ccc;
+}
+.work-space img {
+   display: inline-block;
+  height: 480px;
+  object-fit: cover;      /* keeps proportions */
+  margin: 20px;
+  vertical-align: top;    /* aligns rows properly */
+}
+/* Contact Form */
+#contact-form {
+    margin-top: 20px;
+    margin-left: 30px;
+}
+/* Footer */
+footer {
+    background-color: #0b2a4a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

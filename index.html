@@ -10,8 +10,8 @@
     <!-- Header and Navigations -->
      <header>
         <div class="branding">
-            <img class ="logo" src="./SkyTech logo.png" height="100px" alt="logo">
-            <h1 class ="name">SkyTech Digital Solutions</h1>
+            <img class ="logo" src="./assets/SkyTech logo.png" alt="logo">
+            <h1 class ="name"><strong class="brand-name">Sky<span>Tech</span></strong> Digital Solutions</h1>
         </div>
         <nav>
             <a href="#home">Home</a>
@@ -28,11 +28,75 @@
             <p>We build reliable websites, systems, and digital solutions for local and global clients.</p>
             <a href="#contact" class="cta-link">Get a Free Consultation</a>
          </section>
-         <section id="about" class="about-section">
+         <!-- About Section -->
+          <section id="about" class="content-section">
+             <h2>About SkyTech</h2>
+            <p>
+                SkyTech Digital Solutions is a technology company specializing in web development,
+                IT support, and digital transformation services. Our mission is to empower businesses
+                through smart, scalable, and secure digital solutions.
+            </p>
+          </section>
+          <!-- Services Section -->
+           <section id="services" class="content-section">
+             <h2>Our Services</h2>
 
-         </section>
+            <div class="service-box">
+                <h3>Website Development</h3>
+                <p>Professional static and dynamic websites for businesses.</p>
+                <p class="price">Starting from 8,000 ETB</p>
+            </div>
+
+            <div class="service-box">
+                <h3>System Development</h3>
+                <p>Custom business systems tailored to your workflow.</p>
+                <p class="price">Starting from 15,000 ETB</p>
+            </div>
+
+            <div class="service-box">
+                <h3>IT Support & Consulting</h3>
+                <p>Technical support, maintenance, and IT guidance.</p>
+                <p class="price">Starting from 3,000 ETB</p>
+            </div>
+
+           </section>
+           <!-- Image Section -->
+        <section class="content-section">
+            <h2>Our Work Environment</h2>
+            <div class="work-space">
+                <img src="./assets/Work Space2.png" alt="SkyTech office workspace" clas="work-space2" >
+            <img src="./assets/work space 1.jpg" alt="Web development in progress" class="workspace1">
+            </div>
+
+            
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <h2>Contact Us</h2>
+
+            <p><strong>Phone:</strong> +251 991 05 92 05</p>
+            <p><strong>Email:</strong> contact@skytechdigital.com</p>
+            <p><strong>Location:</strong> Addis Ababa, Ethiopia</p>
+
+            <form id="contact-form">
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" required></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
 
      </main>
+      <footer>
+        <p>&copy; 2026 SkyTech Digital Solutions. All rights reserved.</p>
+    </footer>
     
 </body>
 </html>
